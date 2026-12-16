@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es-AR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -22,14 +22,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Forum&display=swap"
-      rel="stylesheet"
-    />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Forum&family=Albert+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
 
@@ -39,140 +32,114 @@
   <body>
     <!-- HEADER  -->
 
-    <header>
-      <nav class="navbar navbar-expand-lg navbar-light">
-        <div class="container-fluid">
-          <a href="../index.html"
-            ><img
-              src="../img/logo-sin-fondo.png"
-              alt="Logo de Saama Godoy Cruz"
-          /></a>
-          <a class="navbar-brand titulo-header" href="#">Saama Godoy Cruz</a>
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarNav"
-            aria-controls="navbarNav"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav">
-              <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="../index.html"
-                  >Inicio</a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="que-es-saama.html">¿Qué es Saama?</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link resaltado" href="servicios.html"
-                  >Servicios</a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="donde-estamos.html"
-                  >¿Dónde estamos?</a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="contacto.html">Contacto</a>
-              </li>
-            </ul>
-          </div>
+    <header data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg" aria-label="Menú principal">
+      <div class="container">
+        <a class="navbar-brand marca" href="../index.html">
+          <img src="../img/logo-sin-fondo.png" alt="Logo de Saama Godoy Cruz" width="56" height="56" />
+          <span class="titulo-header">Saama Godoy Cruz</span>
+        </a>
+        <a class="btn-whatsapp btn-pedir-turno order-lg-last" href="https://wa.me/5492615138604?text=Hola%20Sonia%2C%20quiero%20pedir%20un%20turno" target="_blank" rel="noopener">Pedir turno</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="que-es-saama.html">¿Qué es Saama?</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="servicios.html">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="donde-estamos.html">¿Dónde estamos?</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Contacto</a>
+          </li>
+          </ul>
         </div>
-      </nav>
-    </header>
+      </div>
+    </nav>
+  </header>
     <!-- MAIN  -->
     <main>
       <h1 class="tituloServicios">Servicios</h1>
 
       <div class="contenedorServicios">
-        <div class="contenedorServicioUno contenedorServicioTarjeta">
-          <img
-            src="../img/img-serv-saama.jpg"
-            alt="mujer recibiendo terapia saama"
-            class="imgServicios"
-          />
-          <h3 class="tituloServicioTarjeta">Terapia Saama</h3>
-          <p class="parrafoServicioTarjeta">
-            La terapia SAAMA® es una herramienta de desbloqueo integral muy
-            útil. Al aplicarla se producen mejoras tanto en personas como en
-            animales. Además también es una técnica para otros aspectos de la
-            vida. Puede llegar a desbloquear cuestiones relacionadas con otras
-            personas, temas de éxito laboral, creatividad, dinero, fobias,
-            adicciones y muchas cosas más.
-          </p>
-          <button class="btnServicios">Más Info</button>
-        </div>
+        <article class="servicioTarjeta">
+          <div class="servicioFoto">
+            <img src="../img/img-serv-saama.jpg" alt="mujer recibiendo terapia saama" class="imgServicios" width="640" height="427" loading="lazy" />
+          </div>
+          <div class="servicioCuerpo">
+            <h3 class="tituloServicioTarjeta">Terapia Saama</h3>
+            <p class="parrafoServicioTarjeta">
+              La terapia SAAMA® es una herramienta de desbloqueo integral muy útil. Al aplicarla se producen mejoras tanto en personas como en animales. Además también es una técnica para otros aspectos de la vida. Puede llegar a desbloquear cuestiones relacionadas con otras personas, temas de éxito laboral, creatividad, dinero, fobias, adicciones y muchas cosas más.
+            </p>
+            <a class="servicioLink" href="https://wa.me/5492615138604?text=Hola%20Sonia%2C%20quiero%20consultar%20por%20Terapia%20Saama" target="_blank" rel="noopener">Consultar por Terapia Saama →</a>
+          </div>
+        </article>
 
-        <div class="contenedorServicioDos contenedorServicioTarjeta">
-          <img
-            src="../img/img-serv-barras.jpg"
-            alt="terapia barra de access"
-            class="imgServicios"
-          />
-          <h3 class="tituloServicioTarjeta">Barras de Acceso</h3>
-          <p class="parrafoServicioTarjeta">
-            Access Bars (o Barras de Acceso) consiste en tocar una serie de
-            puntos específicos en la cabeza con la intención de liberar
-            tensiones y bloqueos mentales y emocionales. Al liberar estos
-            bloqueos, se puede mejorar la salud física, emocional y mental, y
-            promover un mayor sentido de paz y felicidad.
-          </p>
-          <button class="btnServicios">Más Info</button>
-        </div>
+        <article class="servicioTarjeta">
+          <div class="servicioFoto">
+            <img src="../img/img-serv-barras.jpg" alt="terapia barra de access" class="imgServicios" width="640" height="427" loading="lazy" />
+          </div>
+          <div class="servicioCuerpo">
+            <h3 class="tituloServicioTarjeta">Barras de Acceso</h3>
+            <p class="parrafoServicioTarjeta">
+              Access Bars (o Barras de Acceso) consiste en tocar una serie de puntos específicos en la cabeza con la intención de liberar tensiones y bloqueos mentales y emocionales. Al liberar estos bloqueos, se puede mejorar la salud física, emocional y mental, y promover un mayor sentido de paz y felicidad.
+            </p>
+            <a class="servicioLink" href="https://wa.me/5492615138604?text=Hola%20Sonia%2C%20quiero%20consultar%20por%20Barras%20de%20Acceso" target="_blank" rel="noopener">Consultar por Barras de Acceso →</a>
+          </div>
+        </article>
 
-        <div class="contenedorServicioTres contenedorServicioTarjeta">
-          <img
-            src="../img/img-serv-limpieza.jpg"
-            alt="utensilios para realizar limpiezas de energía"
-            class="imgServicios"
-          />
-          <h3 class="tituloServicioTarjeta">Limpieza energética</h3>
-          <p class="parrafoServicioTarjeta">
-            La sesión de limpieza energética busca detectar aquellos rasgos que
-            debilitan el cuerpo energético y eliminarlos para una mejor calidad
-            de vida y bienestar personal. Existen muchos síntomas que se
-            presentan con frecuencia en la sociedad: dolores de cabeza, fatiga,
-            estrés, desánimo, etc.
-          </p>
-          <button class="btnServicios">Más Info</button>
-        </div>
+        <article class="servicioTarjeta">
+          <div class="servicioFoto">
+            <img src="../img/img-serv-limpieza.jpg" alt="utensilios para realizar limpiezas de energía" class="imgServicios" width="640" height="427" loading="lazy" />
+          </div>
+          <div class="servicioCuerpo">
+            <h3 class="tituloServicioTarjeta">Limpieza energética</h3>
+            <p class="parrafoServicioTarjeta">
+              La sesión de limpieza energética busca detectar aquellos rasgos que debilitan el cuerpo energético y eliminarlos para una mejor calidad de vida y bienestar personal. Existen muchos síntomas que se presentan con frecuencia en la sociedad: dolores de cabeza, fatiga, estrés, desánimo, etc.
+            </p>
+            <a class="servicioLink" href="https://wa.me/5492615138604?text=Hola%20Sonia%2C%20quiero%20consultar%20por%20Limpieza%20energ%C3%A9tica" target="_blank" rel="noopener">Consultar por Limpieza energética →</a>
+          </div>
+        </article>
       </div>
     </main>
     <!-- FOOTER  -->
     <footer>
-      <div class="footerContenedor">
-        <div class="footerTerapeuta footerTerapeutaBootsrap">
-          <p>
-            <strong>Terapeuta:</strong> Sonia Mayor <br /><i class="fa-brands fa-whatsapp fa-lg"></i>
-            2615138604
-          </p>
-        </div>
-        <div class="footerRedes footerRedesBootstrap">
-          <p><strong>Seguinos:</strong></p>
-          <ul>
-            <li>
-              <a
-                href="https://www.instagram.com/saama.godoycruz/"
-                target="_blank"
-                ><i class="fa-brands fa-instagram fa-lg"></i></a>
-            </li>
-            <li>
-              <a
-                href="https://www.facebook.com/profile.php?id=100070255953673"
-                target="_blank"
-                ><i class="fa-brands fa-facebook fa-lg"></i></a>
-            </li>
-          </ul>
-        </div>
+    <div class="container footer-contenido">
+      <div class="footer-col">
+        <p class="footer-titulo">Terapeuta: Sonia Mayor</p>
+        <a class="footer-link" href="https://wa.me/5492615138604?text=Hola%20Sonia%2C%20quiero%20pedir%20un%20turno" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp fa-lg" aria-hidden="true"></i> 2615138604
+        </a>
       </div>
-    </footer>
+      <div class="footer-col">
+        <p class="footer-titulo">Consultorio</p>
+        <p>Paula Albarracín 606, Godoy Cruz</p>
+      </div>
+      <div class="footer-col footer-redes">
+        <p class="footer-titulo">Seguinos</p>
+        <ul>
+          <li>
+            <a href="https://www.instagram.com/saama.godoycruz/" target="_blank" rel="noopener"
+              aria-label="Instagram de Saama Godoy Cruz"><i class="fa-brands fa-instagram fa-lg" aria-hidden="true"></i></a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/profile.php?id=100070255953673" target="_blank" rel="noopener"
+              aria-label="Facebook de Saama Godoy Cruz"><i class="fa-brands fa-facebook fa-lg" aria-hidden="true"></i></a>
+          </li>
+        </ul>
+      </div>
+      <p class="footer-aviso">Las sesiones son un acompañamiento complementario y no reemplazan la consulta ni el tratamiento médico.</p>
+    </div>
+  </footer>
   </body>
   <!-- JS DE BOOTSTRAP -->
   <script

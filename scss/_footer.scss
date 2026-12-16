@@ -1,59 +1,78 @@
 /*Footer*/
 
 footer {
-    background-color: $color-principal;
-    border-top: solid 3px $color-bordes;
-    position: absolute;
-    bottom: 0px;
-    width: 100vw;
-    height: fit-content;
-    padding: 10px;
-}
+    width: 100%;
+    background-color: $noche;
+    color: $niebla;
 
-.footerContenedor {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: end;
-    align-items: center;
-}
-
-.footerTerapeuta {
-    margin: 10px 0px 0px 20px;
-    display: flex;
-    justify-content: start;
-    position: absolute;
-    left: 1px;
-}
-
-.footerTerapeutaBootsrap {
-    color: black;
-}
-
-footer {
-    img {
-        width: 30px;
+    .container {
+        max-width: $contenedor;
     }
-
-    ul li {
-        margin: 10px 20px 0px 0px;
-        display: inline-block;
-        list-style: none;
-        width: fit-content;
-    }
-}
-
-.footerRedes {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    margin-right: 20px;
 
     p {
-        margin-right: 10px;
+        margin: 0;
+    }
+
+    a {
+        color: $niebla;
     }
 }
 
-.footerRedesBootstrap {
-    color: black;
+.footer-contenido {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    padding-block: 2rem 1.5rem;
+}
+
+.footer-titulo {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.footer-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    text-decoration: none;
+
+    &:hover {
+        color: $alba;
+    }
+}
+
+.footer-redes {
+    ul {
+        display: flex;
+        gap: 0.25rem;
+        margin: 0;
+        list-style: none;
+    }
+
+    a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+
+        &:hover {
+            color: $alba;
+        }
+    }
+}
+
+.footer-aviso {
+    grid-column: 1 / -1;
+    padding-top: 1rem;
+    border-top: 1px solid rgba($niebla, 0.2);
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
+
+@media (max-width: 768px) {
+    .footer-contenido {
+        grid-template-columns: 1fr;
+    }
 }

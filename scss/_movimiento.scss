@@ -1,0 +1,62 @@
+/* Movimiento: poco, y con un único momento orquestado (hero) */
+
+@keyframes giro {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes entrada {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+// Anillo del hero: ambiente, no protagonista
+.hero-anillo svg {
+    animation: giro 180s linear infinite;
+}
+
+// Entrada al cargar, una sola vez, escalonada cada 80 ms
+.hero-eyebrow,
+.hero h1,
+.hero-subtitulo,
+.hero-contenido .btn-whatsapp {
+    animation: entrada 500ms ease-out both;
+}
+
+.hero h1 {
+    animation-delay: 80ms;
+}
+
+.hero-subtitulo {
+    animation-delay: 160ms;
+}
+
+.hero-contenido .btn-whatsapp {
+    animation-delay: 240ms;
+}
+
+// Fotos de Servicios
+.imgServicios {
+    transition: transform 200ms ease-out;
+}
+
+.servicioTarjeta:hover .imgServicios {
+    transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

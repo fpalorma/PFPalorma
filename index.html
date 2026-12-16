@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es-AR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -20,14 +20,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Forum&display=swap"
-      rel="stylesheet"
-    />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Forum&family=Albert+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
 
@@ -37,101 +30,129 @@
   <body>
     <!-- HEADER -->
 
-    <header>
-      <nav class="navbar navbar-expand-lg navbar-light">
-        <div class="container-fluid">
-          <a href="index.html"
-            ><img src="img/logo-sin-fondo.png" alt="Logo de Saama Godoy Cruz"
-          /></a>
-          <a class="navbar-brand titulo-header" href="#">Saama Godoy Cruz</a>
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarNav"
-            aria-controls="navbarNav"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav">
-              <li class="nav-item">
-                <a
-                  class="nav-link resaltado"
-                  aria-current="page"
-                  href="index.html"
-                  >Inicio</a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="html/que-es-saama.html"
-                  >¿Qué es Saama?</a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="html/servicios.html">Servicios</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="html/donde-estamos.html"
-                  >¿Dónde estamos?</a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="html/contacto.html">Contacto</a>
-              </li>
-            </ul>
-          </div>
+    <header data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg" aria-label="Menú principal">
+      <div class="container">
+        <a class="navbar-brand marca" href="index.html">
+          <img src="img/logo-sin-fondo.png" alt="Logo de Saama Godoy Cruz" width="56" height="56" />
+          <span class="titulo-header">Saama Godoy Cruz</span>
+        </a>
+        <a class="btn-whatsapp btn-pedir-turno order-lg-last" href="https://wa.me/5492615138604?text=Hola%20Sonia%2C%20quiero%20pedir%20un%20turno" target="_blank" rel="noopener">Pedir turno</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="html/que-es-saama.html">¿Qué es Saama?</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="html/servicios.html">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="html/donde-estamos.html">¿Dónde estamos?</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="html/contacto.html">Contacto</a>
+          </li>
+          </ul>
         </div>
-      </nav>
-    </header>
+      </div>
+    </nav>
+  </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-anillo" aria-hidden="true">
+        <svg viewBox="-200 -200 400 400" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+          <polygon points="149.6,-11.2 149.6,11.2 196.0,0.0"/>
+          <polygon points="148.3,22.3 143.3,44.2 191.1,43.6"/>
+          <polygon points="139.6,54.8 129.9,75.0 176.6,85.0"/>
+          <polygon points="124.0,84.5 109.9,102.0 153.2,122.2"/>
+          <polygon points="102.0,109.9 84.5,124.0 122.2,153.2"/>
+          <polygon points="75.0,129.9 54.8,139.6 85.0,176.6"/>
+          <polygon points="44.2,143.3 22.3,148.3 43.6,191.1"/>
+          <polygon points="11.2,149.6 -11.2,149.6 0.0,196.0"/>
+          <polygon points="-22.3,148.3 -44.2,143.3 -43.6,191.1"/>
+          <polygon points="-54.8,139.6 -75.0,129.9 -85.0,176.6"/>
+          <polygon points="-84.5,124.0 -102.0,109.9 -122.2,153.2"/>
+          <polygon points="-109.9,102.0 -124.0,84.5 -153.2,122.2"/>
+          <polygon points="-129.9,75.0 -139.6,54.8 -176.6,85.0"/>
+          <polygon points="-143.3,44.2 -148.3,22.3 -191.1,43.6"/>
+          <polygon points="-149.6,11.2 -149.6,-11.2 -196.0,0.0"/>
+          <polygon points="-148.3,-22.3 -143.3,-44.2 -191.1,-43.6"/>
+          <polygon points="-139.6,-54.8 -129.9,-75.0 -176.6,-85.0"/>
+          <polygon points="-124.0,-84.5 -109.9,-102.0 -153.2,-122.2"/>
+          <polygon points="-102.0,-109.9 -84.5,-124.0 -122.2,-153.2"/>
+          <polygon points="-75.0,-129.9 -54.8,-139.6 -85.0,-176.6"/>
+          <polygon points="-44.2,-143.3 -22.3,-148.3 -43.6,-191.1"/>
+          <polygon points="-11.2,-149.6 11.2,-149.6 -0.0,-196.0"/>
+          <polygon points="22.3,-148.3 44.2,-143.3 43.6,-191.1"/>
+          <polygon points="54.8,-139.6 75.0,-129.9 85.0,-176.6"/>
+          <polygon points="84.5,-124.0 102.0,-109.9 122.2,-153.2"/>
+          <polygon points="109.9,-102.0 124.0,-84.5 153.2,-122.2"/>
+          <polygon points="129.9,-75.0 139.6,-54.8 176.6,-85.0"/>
+          <polygon points="143.3,-44.2 148.3,-22.3 191.1,-43.6"/>
+        </svg>
+      </div>
+      <div class="container hero-contenido">
+        <p class="hero-eyebrow">Terapia Saama y Barras de Acceso · Godoy Cruz</p>
+        <h1>Terapia Saama</h1>
+        <h2 class="hero-subtitulo">¿Querés mejorar tu vida?</h2>
+        <a class="btn-whatsapp" href="https://wa.me/5492615138604?text=Hola%20Sonia%2C%20quiero%20pedir%20un%20turno" target="_blank" rel="noopener">Pedir turno por WhatsApp</a>
+      </div>
+      <svg class="hero-cordillera" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <path fill="currentColor" d="M0 160V112L120 62L200 102L330 28L470 106L560 70L700 122L830 38L960 100L1080 54L1210 112L1320 76L1440 116V160Z"/>
+      </svg>
+    </section>
 
     <!-- MAIN -->
     <main>
-      <div class="mainInicioContenedor">
-        <div class="mainInicio">
-          <h1>Terapia Saama</h1>
-          <h2>¿Querés mejorar tu vida?</h2>
-          <ul>
-            <li>Sintomatologías físicas</li>
-            <li>Revisión energética</li>
-            <li>Bloqueos personales para alcanzar el éxito</li>
-            <li>Fertilidad</li>
-            <li>Limpieza de espacios (viviendas, terrenos, negocios, etc)</li>
-            <li>Abundancia</li>
-          </ul>
-        </div>
-      </div>
+      <section class="temas">
+        <h2>Podés consultar por</h2>
+        <ul class="temas-lista">
+          <li><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i><span>Sintomatologías físicas</span></li>
+          <li><i class="fa-solid fa-bolt" aria-hidden="true"></i><span>Revisión energética</span></li>
+          <li><i class="fa-solid fa-lock-open" aria-hidden="true"></i><span>Bloqueos personales para alcanzar el éxito</span></li>
+          <li><i class="fa-solid fa-seedling" aria-hidden="true"></i><span>Fertilidad</span></li>
+          <li><i class="fa-solid fa-house" aria-hidden="true"></i><span>Limpieza de espacios (viviendas, terrenos, negocios, etc)</span></li>
+          <li><i class="fa-solid fa-coins" aria-hidden="true"></i><span>Abundancia</span></li>
+        </ul>
+      </section>
     </main>
     <!-- FOOTER  -->
     <footer>
-      <div class="footerContenedor">
-        <div class="footerTerapeuta footerTerapeutaBootsrap">
-          <p>
-            <strong>Terapeuta:</strong> Sonia Mayor <br />
-            <i class="fa-brands fa-whatsapp fa-lg"></i> 2615138604
-          </p>
-        </div>
-        <div class="footerRedes footerRedesBootstrap">
-          <p><strong>Seguinos:</strong></p>
-          <ul>
-            <li>
-              <a
-                href="https://www.instagram.com/saama.godoycruz/"
-                target="_blank"
-                ><i class="fa-brands fa-instagram fa-lg"></i></a>
-            </li>
-            <li>
-              <a
-                href="https://www.facebook.com/profile.php?id=100070255953673"
-                target="_blank"
-                ><i class="fa-brands fa-facebook fa-lg"></i></a>
-            </li>
-          </ul>
-        </div>
+    <div class="container footer-contenido">
+      <div class="footer-col">
+        <p class="footer-titulo">Terapeuta: Sonia Mayor</p>
+        <a class="footer-link" href="https://wa.me/5492615138604?text=Hola%20Sonia%2C%20quiero%20pedir%20un%20turno" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp fa-lg" aria-hidden="true"></i> 2615138604
+        </a>
       </div>
-    </footer>
+      <div class="footer-col">
+        <p class="footer-titulo">Consultorio</p>
+        <p>Paula Albarracín 606, Godoy Cruz</p>
+      </div>
+      <div class="footer-col footer-redes">
+        <p class="footer-titulo">Seguinos</p>
+        <ul>
+          <li>
+            <a href="https://www.instagram.com/saama.godoycruz/" target="_blank" rel="noopener"
+              aria-label="Instagram de Saama Godoy Cruz"><i class="fa-brands fa-instagram fa-lg" aria-hidden="true"></i></a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/profile.php?id=100070255953673" target="_blank" rel="noopener"
+              aria-label="Facebook de Saama Godoy Cruz"><i class="fa-brands fa-facebook fa-lg" aria-hidden="true"></i></a>
+          </li>
+        </ul>
+      </div>
+      <p class="footer-aviso">Las sesiones son un acompañamiento complementario y no reemplazan la consulta ni el tratamiento médico.</p>
+    </div>
+  </footer>
   </body>
   <!-- JS DE BOOTSTRAP -->
   <script

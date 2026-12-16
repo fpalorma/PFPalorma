@@ -1,0 +1,44 @@
+/* Botones */
+
+// Verde = "escribile a Sonia". Solo botones que abren WhatsApp.
+.btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.55rem 1.1rem;
+    border-radius: 6px;
+    background-color: $verde;
+    color: $papel;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 150ms;
+
+    &:hover {
+        background-color: darken($verde, 6%);
+        color: $papel;
+    }
+}
+
+// Secundario: no compite con el verde de WhatsApp.
+.btn-secundario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    min-height: 44px;
+    padding: 0.55rem 1.1rem;
+    border: 2px solid $tinta;
+    border-radius: 6px;
+    background-color: transparent;
+    color: $tinta;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 150ms, color 150ms;
+
+    &:hover {
+        background-color: $tinta;
+        color: $niebla;
+    }
+}
