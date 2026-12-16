@@ -1,4 +1,20 @@
-$color-bordes:rgb(56, 27, 89);
-$color-titulos:rgb(19, 2, 39);
-$color-principal:rgb(166, 133, 204);
-$color-secundario:#caaeebff;
+// ---- Tokens del rediseño (SPEC 01) ----
+// Color
+$noche:  #1E1744;   // fondo de hero, header y footer
+$tinta:  #2F2A5E;   // texto y títulos sobre claro
+$alba:   #F0B6DA;   // horizonte del hero, activo del menú, foco sobre oscuro
+$niebla: #F4EFFA;   // fondo general de la página
+$verde:  #0E7C5A;   // ÚNICO color de acción (WhatsApp)
+$papel:  #FFFFFF;   // tarjetas y campos
+
+// Tipografía
+$fuente-titulo: "Forum", serif;
+$fuente-texto:  "Albert Sans", sans-serif;
+// h1 hero clamp(2.4rem, 6vw, 4.5rem) · h2 1.8rem→2.6rem · h3 1.4rem
+// texto 1.0625rem, interlineado 1.65 · medida máxima 62ch
+
+// Layout
+$contenedor: 1100px;
+$bp-movil: 600px;
+$bp-tablet: 900px;
+$bp-desktop: 1200px;

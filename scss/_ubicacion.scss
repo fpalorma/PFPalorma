@@ -1,25 +1,47 @@
 /*main donde estamos*/
 
-.tituloUbicacion {
-    text-align: center;
+.mainUbicacion {
+    max-width: none;
+    padding-inline: 0;
 }
 
-.parrafoUbicacion {
-    font-size: 2rem;
-    margin-left: 20px;
-    text-align: left;
-    display: block;
-    width: 350px;
-    padding: 10px;
+.ubicacionTitulo {
+    max-width: $contenedor;
+}
+
+.ubicacion {
+    position: relative;
 }
 
 .mapa {
-    width: 70%;
+    display: block;
+    width: 100%;
+    height: clamp(320px, 58vh, 640px);
 }
 
-.contenedorUbicacion {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    justify-items: center;
-    margin-top: 50px;
+.ubicacionTarjeta {
+    padding: 1.5rem;
+    background-color: $papel;
+    box-shadow: 0 1px 2px rgba($noche, 0.08);
+
+    p {
+        margin-bottom: 1rem;
+    }
+}
+
+.ubicacionBotones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+@media (min-width: 801px) {
+    .ubicacionTarjeta {
+        position: absolute;
+        left: max(1rem, calc((100% - #{$contenedor}) / 2 + 2rem));
+        bottom: 1.5rem;
+        width: min(400px, calc(100% - 2rem));
+        border-radius: 6px;
+        box-shadow: 0 4px 16px rgba($noche, 0.25);
+    }
 }

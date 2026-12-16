@@ -1,12 +1,44 @@
-* {
-    margin: 0;
+:root {
+    --noche: #{$noche};
+    --tinta: #{$tinta};
+    --alba: #{$alba};
+    --niebla: #{$niebla};
+    --verde: #{$verde};
+    --papel: #{$papel};
+    --fuente-titulo: #{$fuente-titulo};
+    --fuente-texto: #{$fuente-texto};
+    --contenedor: #{$contenedor};
+}
+
+ul, ol {
     padding: 0;
 }
 
 body {
-    background-image: linear-gradient(to top, #a18cd1 0%, #fbc2eb 100%);
-    position: relative;
-    padding-bottom: 100px;
-    overflow-x: hidden;
+    background-color: $niebla;
+    color: $tinta;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    display: flex;
+    flex-direction: column;
     min-height: 100vh;
+}
+
+/* Foco visible */
+
+:focus-visible {
+    outline: 3px solid $verde;
+    outline-offset: 2px;
+}
+
+header,
+footer,
+.hero {
+    :focus-visible {
+        outline-color: $alba;
+    }
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
 }

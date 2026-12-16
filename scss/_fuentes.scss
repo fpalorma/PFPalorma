@@ -1,9 +1,9 @@
 /* Fuentes */
 
-p, li, a {
-    font-family: 'Montserrat', sans-serif !important;
-  }
-  
-  h1, h2, h3, .titulo-header {
-    font-family: 'Forum', serif !important;
-  }
+body {
+    font-family: $fuente-texto;
+}
+
+h1, h2, h3, .titulo-header {
+    font-family: $fuente-titulo;
+}
